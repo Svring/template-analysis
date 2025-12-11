@@ -1,0 +1,58 @@
+# Dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Build outputs
+dist
+build
+.next
+.nuxt
+.output
+
+# Generated BAML client (will be regenerated during Docker build)
+src/baml_client
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Lock files (we copy package.json separately)
+bun.lockb
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Test and coverage
+coverage
+.nyc_output
+*.test.ts
+*.spec.ts
+
+# Misc
+*.log
+.cache
+.temp
+.tmp
+
